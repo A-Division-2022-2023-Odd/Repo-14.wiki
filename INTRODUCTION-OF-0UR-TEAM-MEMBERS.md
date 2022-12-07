@@ -7,7 +7,7 @@ ROLL NO          : 124
 TEAM NO          : 14
 MEMBER NAME      : ANUPAMA S.BADIGER
 GITHUB USERNAME  : 
-USN NO           : 01fe22bbt014@kletech.ac.in
+USN NO           : 01fe22bbt014
 ROLL NO          : 163
 
 TEAM NO          : 14
