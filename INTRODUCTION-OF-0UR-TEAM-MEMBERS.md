@@ -11,13 +11,13 @@ USN NO           : 01fe22bbt014
 ROLL NO          : 163
 
 TEAM NO          : 14
-MEMBER NAME      : 
-GITHUB USERNAME  :
-USN NO           :
-ROLL NO          : 
+MEMBER NAME      : Yusuf bagawan
+GITHUB USERNAME  :01fe22bme034@kletech.ac.in
+USN NO           :01fe22bme034
+ROLL NO          : 133
 
 TEAM NO          : 14
-MEMBER NAME      : 
-GITHUB USERNAME  : 
-USN NO           : 
-ROLL NO          : 
+MEMBER NAME      : Prajwal Nimbalkar
+GITHUB USERNAME  : Prajwalnimbalkar
+USN NO           : 01fe22bcv014
+ROLL NO          : 113
