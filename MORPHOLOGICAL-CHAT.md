@@ -7,3 +7,14 @@ MORPHOLOGICAL CHART
 |4|WORKING OF MACHINE|
 |5|MOBILITY OF MACHINE|
 |6|PACKING SYSTEM|
+
+
+
+![Presentation1(1)](https://user-images.githubusercontent.com/119513153/207082448-199702df-4713-4230-a73b-1551cb3a8d08.jpg)
+
+
+
+
+
+
+
