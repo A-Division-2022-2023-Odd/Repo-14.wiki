@@ -14,37 +14,40 @@
 | Semioautomatic  |     7   | ++       |   +      | Datum    |    +     |
 | Portable        |     6   | +        |   ++     |  Datum   |    +     |
 |Opaque           |     6   | ++       |   +      |  Datum   |    +     |
-|Durable          |    8    | -        |   -      |  Datum   |    -     |
+|Durable          |    8    | ++       |   -      |  Datum   |    -     |
 |User friendly    |8        |++        |  ++      |  Datum   |  ++      |
 |Cost             |    7    | ++       |   +      |  Datum   |    +     |
-|Score(+)         |         |    62    |    48    |    0     |    42    |
-|Score(-)         |         |    16    |    8     |    0     |    16    |
-|Total            |   76    |    46    |    40    |    0     |    16    |
+|Score(+)         |         |    78    |    48    |    0     |    42    |
+|Score(-)         |         |     0    |    8     |    0     |    16    |
+|Total            |   76    |    78    |    40    |    0     |    16    |
 
 ## TASK-3.Justifications for given scores.
 | Design no.   |  Objectives   |  Score Alloted   |  Justification for the scores  |
 |--------------|---------------|------------------|--------------------------------|
-|         01   | Semiautomatic |      7           |   Datum                        |
-|              | Portable      |      9           |   Datum                        |
-|              | Opaque        |      6           |   Datum                        |
-|              | Durable       |      8           |   Datum                        |
-|              | User friendly |                  |   Datum                        |
-|              | Cost          |      7           |   Datum                        |
-|         02   | Semiautomatic |      +           | There should be little better safety  |
-|              | Portable      |      ++          | It is semiautomatic    |
-|              | Opaque        |      +           | It is better than portable than datum   |
-|              | Durable       |      -           | Parts are available everywhere  |
-|              |User friendly  |                  |                               |
-|              | Cost          |      +           | Cost is moderate    |
-|         03   | Semiautomatic |      ++          | Similar to datum    |
-|              | Portable      |      +           | Similar to datum    |
-|              | Opaque        |      ++          | It is better than datum   |
-|              | Durable       |      -           | Parts are available everywhere  |
-|              | User friendly |                  |             |
-|              | cost          |      ++          | High cost   |
-|         04   | Semiautomatic |      +           | Its safer than one we choose    |
-|              | Portable      |      +           | Same as datum    |
-|              | Opaque        |      +           | It is too longer than datum    |
-|              | Durable       |      -           | Parts are not easily accesible    |
-|              | User friendly |                  |                    |
-|              | Cost          |      +           | Average cost    |
+|         01   | Semiautomatic |      ++          |  It is fully semiautomatic     |
+|              | Portable      |      +           |  It is easy portable           |
+|              | Opaque        |      ++          |  Not able to be seen through   |
+|              | Durable       |     ++           |  It has high durability        |
+|              | User friendly |     ++           |  Convenient                    |
+|              | Cost          |     ++           |  High cost                     |
+|--------------|---------------|------------------|--------------------------------|
+|         02   | Semiautomatic |      +           | Not better than datum          |
+|              | Portable      |      ++          | It is easy portable            |
+|              | Opaque        |      +           | Not able to seen like datum    |
+|              | Durable       |      -           | It has low durable             |
+|              |User friendly  |     ++           | It is not more user friendly than datum|
+|              | Cost          |      +           | Cost is moderate               |
+|--------------|---------------|------------------|--------------------------------|
+|         03   | Semiautomatic |      0           | Datum                          |
+|              | Portable      |      0           | Datum                          |
+|              | Opaque        |      0           | Datum                          |
+|              | Durable       |      0           | Datum                          |
+|              | User friendly |      0           | Datum                          |
+|              | cost          |      0           | Datum                          |
+|--------------|---------------|------------------|--------------------------------|
+|         04   | Semiautomatic |      +           | It is not as semiautomatic as datum|
+|              | Portable      |      +           | Portable but less than  datum  |
+|              | Opaque        |      +           | It is fully transparent        |
+|              | Durable       |      -           | Low durability                 |
+|              | User friendly |      ++          | It is user friendly            |
+|              | Cost          |      +           | Average cost                   |
