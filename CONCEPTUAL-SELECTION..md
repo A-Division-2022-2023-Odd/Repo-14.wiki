@@ -1,23 +1,25 @@
 ## TASK-1. Assigning weights to the objectives.
 |Objectives | Weights |
 |-----------|---------|
-|Safety     |    7    |
-|Ease of use|    6    |
-|Portability|    6    |
-|Use of standard parts |    8    |
+|Semiautomatic    |    7    |
+|Portable  |    6    |
+|opaque |    6    |
+|Durable |    8    |
+|User friendly |   8   |
 |Cost       |    7    |
 
 ## TASK-2.Writing pugh chart.
 |Design objectives| weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-----------------|---------|----------|----------|----------|----------|
-| Safety          |     7   | Datum    |   +      |    ++    |    +     |
-| Ease of use     |     6   | Datum    |   ++     |    +     |    +     |
-|Portability      |     6   | Datum    |   +      |    ++    |    +     |
-|Use of standard parts    |    8   | Datum    |   -      |    -     |    -     |
-|Cost             |    7   | Datum    |   +      |    ++     |    +     |
-|Score(+)         |         |    0     |    38    |    49    |    29    |
-|Score(-)         |         |    0    |    8    |    16     |    16     |
-|Total            |   76    |    0    |    30    |    33    |    13    |
+| Semioautomatic  |     7   | ++       |   +      | Datum    |    +     |
+| Portable        |     6   | +        |   ++     |  Datum   |    +     |
+|Opaque           |     6   | ++       |   +      |  Datum   |    +     |
+|Durable          |    8    | -        |   -      |  Datum   |    -     |
+|User friendly    |8        |++        |  ++      |  Datum   |  ++      |
+|Cost             |    7    | ++       |   +      |  Datum   |    +     |
+|Score(+)         |         |    62    |    48    |    0     |    42    |
+|Score(-)         |         |    16    |    8     |    0     |    16    |
+|Total            |   76    |    46    |    40    |    0     |    16    |
 
 ## TASK-3.Justifications for given scores.
 | Design no.   |  Objectives   |  Score alloted   |  Justification for the scores  |
