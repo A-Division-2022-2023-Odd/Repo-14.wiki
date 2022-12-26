@@ -26,7 +26,7 @@
 |--------------|---------------|------------------|--------------------------------|
 |         01   | Semiautomatic |      ++          |  It is fully semiautomatic     |
 |              | Portable      |      +           |  It is easy portable           |
-|              | Opaque        |      ++          |  Not able to be seen through   |
+|              | Opaque        |      ++          |  It is more opaque than datum  |
 |              | Durable       |     ++           |  It has high durability        |
 |              | User friendly |     ++           |  Convenient                    |
 |              | Cost          |     ++           |  High cost                     |
