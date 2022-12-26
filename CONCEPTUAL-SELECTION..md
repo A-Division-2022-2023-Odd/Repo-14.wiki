@@ -22,25 +22,29 @@
 |Total            |   76    |    46    |    40    |    0     |    16    |
 
 ## TASK-3.Justifications for given scores.
-| Design no.   |  Objectives   |  Score alloted   |  Justification for the scores  |
+| Design no.   |  Objectives   |  Score Alloted   |  Justification for the scores  |
 |--------------|---------------|------------------|--------------------------------|
-|         01   | Safety        |      7           |   Datum                        |
-|              | Ease of use   |      9           |   Datum                        |
-|              | Portability   |      6           |   Datum                        |
-|              | Use of parts  |      8           |   Datum                        |
+|         01   | Semiautomatic |      7           |   Datum                        |
+|              | Portable      |      9           |   Datum                        |
+|              | Opaque        |      6           |   Datum                        |
+|              | Durable       |      8           |   Datum                        |
+|              | User friendly |                  |   Datum                        |
 |              | Cost          |      7           |   Datum                        |
-|         02   | Safety        |      +           | There should be little better safety  |
-|              | Ease of use   |      ++          | It is semiautomatic    |
-|              | Portability   |      +           | It is better than portable than datum   |
-|              | Use of parts  |      -           | Parts are available everywhere  |
+|         02   | Semiautomatic |      +           | There should be little better safety  |
+|              | Portable      |      ++          | It is semiautomatic    |
+|              | Opaque        |      +           | It is better than portable than datum   |
+|              | Durable       |      -           | Parts are available everywhere  |
+|              |User friendly  |                  |                               |
 |              | Cost          |      +           | Cost is moderate    |
-|         03   | Safety        |      ++          | Similar to datum    |
-|              | Ease of use   |      +           | Similar to datum    |
-|              | Portability   |      ++          | It is better than datum   |
-|              | Use of parts  |      -           | Parts are available everywhere  |
+|         03   | Semiautomatic |      ++          | Similar to datum    |
+|              | Portable      |      +           | Similar to datum    |
+|              | Opaque        |      ++          | It is better than datum   |
+|              | Durable       |      -           | Parts are available everywhere  |
+|              | User friendly |                  |             |
 |              | cost          |      ++          | High cost   |
-|         04   | Safety        |      +           | Its safer than one we choose    |
-|              | Ease of use   |      +           | Same as datum    |
-|              | Portability   |      +           | It is too longer than datum    |
-|              | Use of parts  |      -           | Parts are not easily accesible    |
+|         04   | Semiautomatic |      +           | Its safer than one we choose    |
+|              | Portable      |      +           | Same as datum    |
+|              | Opaque        |      +           | It is too longer than datum    |
+|              | Durable       |      -           | Parts are not easily accesible    |
+|              | User friendly |                  |                    |
 |              | Cost          |      +           | Average cost    |
