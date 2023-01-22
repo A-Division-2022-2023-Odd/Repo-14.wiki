@@ -3,7 +3,7 @@
 AM
 # FLOW CHART
 ![IMG-20230123-WA0000 50](https://user-images.githubusercontent.com/119588821/213946552-4f610e2f-c17c-4912-aa75-9f03cda3c5d0.jpg)
-BILL OF MATERIAL
+# BILL OF MATERIAL
 |SI NO|PART NAME|DESCRIPION|QUANTITY|
 |-----|---------|----------|--------|
 |1|ARDUINO|TO PROGRAME|3|
