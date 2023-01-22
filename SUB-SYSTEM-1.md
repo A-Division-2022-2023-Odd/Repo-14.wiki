@@ -2,3 +2,4 @@
 ![IMG-20230122-WA0019 47](https://user-images.githubusercontent.com/119588821/213922685-4593aae4-51e1-40f5-a19a-b7bb2393e787.jpg)
 # FLOW CHART
 ![IMG-20230122-WA0018 49](https://user-images.githubusercontent.com/119588821/213922989-8c45b586-990f-463f-8fd0-77db3f10ddec.jpg)
+# Bill of Material
