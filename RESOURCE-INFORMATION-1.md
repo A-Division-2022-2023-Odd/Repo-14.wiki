@@ -7,4 +7,5 @@
 |------|-----------|-------------|----------|
 | 1 | Funnel shaped container | Used to store gooseberries before sorting | 1|
 | 2 | Tube | It transfers gooseberries from container | 1 |
-| 3 | Servo Motor | It send gooseberries to mesh | 1 |
+| 3 | Arduino mega 2560 | To access the servo motor | 1 |
+| 4 | Servo Motor | It send gooseberries to mesh | 1 |
