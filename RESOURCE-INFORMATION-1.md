@@ -9,3 +9,5 @@
 | 2 | Tube | It transfers gooseberries from container | 1 |
 | 3 | Arduino mega 2560 | To access the servo motor | 1 |
 | 4 | Servo Motor | It send gooseberries to mesh | 1 |
+# MODEL
+![IMG-20230130-WA0009 51](https://user-images.githubusercontent.com/119588821/215849306-948a2b61-a9f3-40d7-956a-ec7358aaa125.jpg)
