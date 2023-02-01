@@ -1,6 +1,6 @@
 Bill of materials
 
-|SI.NO |PART NAME|DESCRIPTION|QUANTITY|
+|SI.NO PART NAME|DESCRIPTION|QUANTITY|
 ---------------------------------------
  1      Ir sensor To sense.     3
                    the dry
